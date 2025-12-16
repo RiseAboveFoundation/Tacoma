@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rise Above Foundation | Tacoma, WA</title>
+  <meta name="description" content="Rise Above Foundation provides stable housing and coordinated mental health, substance use, and medical treatment for individuals experiencing homelessness in Tacoma, Washington." />
+  <style>
+    :root {
+      --primary: #1f6f8b;
+      --secondary: #99c24d;
+      --dark: #1a1a1a;
+      --light: #f7f9fb;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #145369);
+      color: #fff;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.75rem;
+    }
+    header p {
+      max-width: 700px;
+      margin: 0 auto 1.25rem;
+      font-size: 1.05rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--secondary);
+      color: #1a1a1a;
+      padding: 0.75rem 1.5rem;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: var(--primary);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-bottom: 0.75rem;
+      color: var(--primary);
+    }
+    .mission {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.05rem;
+    }
+    .contact {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 2rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      max-width: 700px;
+      margin: auto;
+    }
+    footer {
+      background: #0f2f3a;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+    footer p {
+      margin-bottom: 0.25rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rise Above Foundation</h1>
+    <p>Providing stable housing and coordinated care to help individuals experiencing homelessness rise above crisis and begin their journey to recovery.</p>
+    <p style="margin-top:0.5rem;font-weight:bold;">501(c)(3) Nonprofit Organization</p>
+    <a href="#contact" class="btn">Get Involved</a>
+  </header>
+
+  <section id="mission">
+    <h2>Our Mission</h2>
+    <p class="mission">
+      Rise Above Foundation is a Washington State 501(c)(3) nonprofit organization dedicated to serving individuals experiencing homelessness. Our mission is to reduce homelessness and improve community health by providing stable, supportive housing while coordinating access to mental health services, substance use disorder treatment, and medical care through licensed and accredited treatment partners. We utilize a recovery-oriented, person-centered approach that promotes dignity, self-sufficiency, and long-term stability.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>What We Do</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Stable Housing</h3>
+        <p>Provision of safe, supportive housing environments that reduce barriers to care and allow participants to engage consistently in treatment and recovery services.</p>
+      </div>
+      <div class="card">
+        <h3>Mental Health Services</h3>
+        <p>Coordinated access to evidence-based mental health treatment delivered by licensed providers, supporting stabilization, recovery, and improved quality of life.</p>
+      </div>
+      <div class="card">
+        <h3>Substance Use Disorder Treatment</h3>
+        <p>Referral and coordination with certified substance use disorder treatment programs utilizing evidence-based practices aligned with state and federal standards.</p>
+      </div>
+      <div class="card">
+        <h3>Medical Care Coordination</h3>
+        <p>Ongoing coordination of primary and specialty medical care through trusted healthcare partners to address acute and chronic health conditions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="outcomes">
+    <h2>Program Outcomes & Impact</h2>
+    <p class="mission">
+      Rise Above Foundation is committed to accountability, transparency, and measurable outcomes. Our programs are designed to align with Washington State public health and housing stability priorities. Key outcomes include increased housing retention, improved engagement in behavioral health treatment, reduced emergency service utilization, and improved overall health and self-sufficiency among participants.
+    </p>
+  </section>
+
+  <section id="equity">
+    <h2>Equity & Non-Discrimination</h2>
+    <p class="mission">
+      Rise Above Foundation provides services without discrimination based on race, color, national origin, religion, sex, gender identity, sexual orientation, age, disability, or veteran status. We are committed to equitable access to services and culturally responsive practices that respect the dignity and lived experiences of the individuals we serve.
+    </p>
+  </section>
+
+  <section id="governance">
+    <h2>Governance & Fiscal Responsibility</h2>
+    <p class="mission">
+      As a 501(c)(3) nonprofit organization, Rise Above Foundation operates under the oversight of a governing board and adheres to all applicable federal and Washington State nonprofit regulations. We maintain sound fiscal management practices, responsible stewardship of funds, and collaborative partnerships to ensure resources are used effectively in support of our mission.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact & Location</h2>
+    <div class="contact">
+      <p><strong>Rise Above Foundation</strong><br />501(c)(3) Nonprofit Organization</p>
+      <p>3315 S. 19th Street<br />Tacoma, Washington 98405</p>
+      <p style="margin-top: 1rem;">Rise Above Foundation operates in alignment with Washington State nonprofit standards and collaborates with licensed and accredited service providers. Our programs are designed to complement regional Continuum of Care efforts and support public health goals related to housing stability, behavioral health access, and community reintegration.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Rise Above Foundation</p>
+    <p>Tacoma, Washington</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
